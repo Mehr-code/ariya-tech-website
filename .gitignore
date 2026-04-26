@@ -1,0 +1,76 @@
+# =========================
+# Node / JavaScript
+# =========================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# اگر می‌خوای لاک‌فایل رو نگه داری، سه خط بالا رو حذف کن 👆
+
+# =========================
+# Build / Output
+# =========================
+dist/
+build/
+.cache/
+temp/
+tmp/
+
+# Vite cache
+.vite/
+
+# =========================
+# OS files (Windows / macOS)
+# =========================
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# =========================
+# IDE / Editor
+# =========================
+
+# VS Code
+.vscode/
+.history/
+
+# JetBrains (WebStorm, IntelliJ, ...)
+.idea/
+
+# =========================
+# Env / Keys / Sensitive
+# =========================
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# =========================
+# Logs
+# =========================
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# =========================
+# Misc
+# =========================
+*.tmp
+*.swp
+*.swo
